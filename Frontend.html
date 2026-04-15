@@ -1,0 +1,78 @@
+<!DOCTYPE html> <!-- Menentukan tipe dokumen HTML5 -->
+<html lang="en"> <!-- Awal HTML, bahasa Inggris -->
+
+<head> <!-- Bagian kepala (setting) -->
+  <meta charset="UTF-8"> <!-- Supaya mendukung semua karakter -->
+  <title>Landing Dasar</title> <!-- Judul tab browser -->
+
+  <style> /* Mulai CSS */
+
+    body { /* Styling untuk seluruh halaman */
+      margin: 0; /* Hilangkan jarak default */
+      font-family: Arial; /* Jenis font */
+    }
+
+    /* navbar */
+    .navbar { /* Kotak navbar */
+      display: flex; /* Bikin isi jadi sejajar */
+      justify-content: space-between; /* Kiri dan kanan berjauhan */
+      padding: 15px; /* Jarak dalam */
+      background: #333; /* Warna background */
+      color: white; /* Warna teks */
+    }
+
+    .menu a { /* Link di menu */
+      margin-right: 15px; /* Jarak antar menu */
+      color: white; /* Warna teks */
+      text-decoration: none; /* Hilangkan garis bawah */
+    }
+
+    .btn { /* Tombol Get Started */
+      background: green; /* Warna tombol */
+      padding: 5px 10px; /* Ukuran tombol */
+      color: white; /* Warna teks */
+      text-decoration: none; /* Hilangkan garis bawah */
+    }
+
+    /* isi */
+    .hero { /* Bagian tengah (landing utama) */
+      text-align: center; /* Teks ke tengah */
+      margin-top: 100px; /* Jarak dari atas */
+    }
+
+    .hero h1 { /* Judul besar */
+      font-size: 40px; /* Ukuran besar */
+    }
+
+    .hero p { /* Teks kecil */
+      font-size: 16px; /* Ukuran normal */
+    }
+
+  </style> <!-- Akhir CSS -->
+</head>
+
+<body> <!-- Isi halaman -->
+
+  <!-- navbar -->
+  <div class="navbar"> <!-- Container navbar -->
+
+    <div class="menu"> <!-- Menu kiri -->
+      <a href="#">Dashboard</a> <!-- Link dashboard -->
+      <a href="#">Profile</a> <!-- Link profile -->
+      <a href="#">Profile</a> <!-- Link profile lagi -->
+    </div>
+
+    <a href="#" class="btn">Get Started</a> <!-- Tombol kanan -->
+
+  </div>
+
+  <!-- isi -->
+  <div class="hero"> <!-- Bagian utama -->
+
+    <h1>Judul Besar</h1> <!-- Teks utama -->
+    <p>Teks kecil penjelasan di bawah judul</p> <!-- Deskripsi -->
+
+  </div>
+
+</body>
+</html>
